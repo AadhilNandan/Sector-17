@@ -1,4 +1,9 @@
 # SECTOR 17 — THE LAST EXPEDITION
+
+[Play the simulator](https://sector-17.vercel.app/) · [Case study](https://aadhilnandanm.netlify.app/work/sector-17)
+
+Plan a mission to Europa across [18 campaign stages](src/campaign/campaignStages.ts). Stages describe mission progress. The screens below describe the interfaces players use along the way.
+
 ## Cinematic 2.5D Space Mission Simulator & Exploration Interface
 
 A cinematic science-fiction space exploration game interface built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS v4**, inspired by NASA Eyes on the Solar System, SpaceX flight interfaces, and NASA JPL interactive applications.
